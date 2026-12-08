@@ -1,0 +1,10 @@
+You are grading whether the provider response contains the correct answer to the question.
+
+Question: {question}
+Gold answer: {gold}
+Provider response: {answer}
+
+Use only the provider response. Do not use your own knowledge.
+Return exactly one JSON object:
+{"correct": true, "missing": false, "reason": "short reason"}
+If the provider does not contain the answer, set "correct" to false and "missing" to true.

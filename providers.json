@@ -1,0 +1,46 @@
+{
+  "flowda": {
+    "endpoint_env": "FLOWDA_ENDPOINT",
+    "api_key_env": "FLOWDA_API_KEY",
+    "payload_template_env": "FLOWDA_PAYLOAD_TEMPLATE"
+  },
+  "firecrawl": {
+    "endpoint": "https://api.firecrawl.dev/v1/search",
+    "endpoint_env": "FIRECRAWL_ENDPOINT",
+    "api_key_env": "FIRECRAWL_API_KEY",
+    "payload_template_env": "FIRECRAWL_PAYLOAD_TEMPLATE"
+  },
+  "tavily": {
+    "endpoint": "https://api.tavily.com/search",
+    "endpoint_env": "TAVILY_ENDPOINT",
+    "api_key_env": "TAVILY_API_KEY",
+    "payload_template_env": "TAVILY_PAYLOAD_TEMPLATE"
+  },
+  "context_dev": {
+    "endpoint_env": "CONTEXT_DEV_ENDPOINT",
+    "api_key_env": "CONTEXT_DEV_API_KEY",
+    "payload_template_env": "CONTEXT_DEV_PAYLOAD_TEMPLATE"
+  },
+  "exa": {
+    "endpoint": "https://api.exa.ai/search",
+    "endpoint_env": "EXA_ENDPOINT",
+    "api_key_env": "EXA_API_KEY",
+    "payload_template_env": "EXA_PAYLOAD_TEMPLATE"
+  },
+  "bright_data": {
+    "endpoint_env": "BRIGHTDATA_ENDPOINT",
+    "api_key_env": "BRIGHTDATA_API_KEY",
+    "payload_template_env": "BRIGHTDATA_PAYLOAD_TEMPLATE"
+  },
+  "jina": {
+    "endpoint": "https://s.jina.ai/",
+    "endpoint_env": "JINA_ENDPOINT",
+    "api_key_env": "JINA_API_KEY",
+    "payload_template_env": "JINA_PAYLOAD_TEMPLATE"
+  },
+  "oxylabs": {
+    "endpoint_env": "OXYLABS_ENDPOINT",
+    "api_key_env": "OXYLABS_API_KEY",
+    "payload_template_env": "OXYLABS_PAYLOAD_TEMPLATE"
+  }
+}
