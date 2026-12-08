@@ -9,6 +9,7 @@ In June 2026, a public AI scraping benchmark re-checked pricing pages and re-ran
 
 | Tool | Score | Cost per 1M pages | Takeaway |
 |---|---:|---:|---|
+| Flowda | TBD | TBD | Our product. Added to the benchmark as the baseline reference. |
 | Firecrawl | 10/10 | $666 | Best LLM-ready content tool. 1 credit per page for scrape/crawl. Extract is token-metered at 15 tokens per credit. |
 | ScrapeGraphAI | 10/10 | $2,000 | SmartScraper 10 credits/page; Markdownify 2 credits/page. Bundles proxy rotation and anti-bot, but harder to debug on hard targets. |
 | Skrape.ai | 9.5/10 | $5,000 | Schema-first developer experience. 1 credit HTML-to-Markdown; 5 credits AI extraction. |
