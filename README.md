@@ -6,20 +6,20 @@ A workflow-first comparison guide and early benchmark workbench for AI agents, R
 >
 > **Benchmark status: pre-results.** No measured cross-provider leaderboard is published. Existing scripts are an experimental scaffold, not validated integrations for every listed provider.
 
-Try [flowda ai](https://flowda.ai/?utm_source=reddi&utm_medium=cpc) · [Method and community drafts](docs/README.md) · [Results status](analysis/README.md)
+Try [flowda ai](https://flowda.ai/?utm_source=reddi\&utm_medium=cpc) · [Method and community drafts](docs/README.md) · [Results status](analysis/README.md)
 
 ## What does Flowda do?
 
-[flowda ai](https://flowda.ai/?utm_source=reddi&utm_medium=cpc) provides an API for live web search, public-page reading, structured records from supported stores, site URL discovery, and scheduled page-change checks.
+[flowda ai](https://flowda.ai/?utm_source=reddi\&utm_medium=cpc) provides an API for live web search, public-page reading, structured records from supported stores, site URL discovery, and scheduled page-change checks.
 
-| Workflow | Documented Flowda capability | Boundary to check |
-|---|---|---|
-| Find sources for an agent | Search web, news, shopping, or academic results; optionally read results using `extract_content: true` | Test relevance and coverage on your own queries |
-| Convert a page into context | Public-page Scrape with Markdown, optional HTML or links | Public HTTP(S) pages only; not a promise to read every site |
-| Extract store records | Templates for supported product, search, and listing pages | Supported stores/templates, not universal arbitrary-schema extraction |
-| Discover pages | Map URLs from sitemaps and links | Discovery is not equivalent to recursive crawling and content extraction |
-| Track page changes | Watch with diffs, webhooks, and API retrieval | Test detection and delivery on your own workload |
-| Connect an agent | Hosted MCP, Agent Skills, and CLI | These integrations require an API key |
+| Workflow                    | Documented Flowda capability                                                                           | Boundary to check                                                        |
+| --------------------------- | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------ |
+| Find sources for an agent   | Search web, news, shopping, or academic results; optionally read results using `extract_content: true` | Test relevance and coverage on your own queries                          |
+| Convert a page into context | Public-page Scrape with Markdown, optional HTML or links                                               | Public HTTP(S) pages only; not a promise to read every site              |
+| Extract store records       | Templates for supported product, search, and listing pages                                             | Supported stores/templates, not universal arbitrary-schema extraction    |
+| Discover pages              | Map URLs from sitemaps and links                                                                       | Discovery is not equivalent to recursive crawling and content extraction |
+| Track page changes          | Watch with diffs, webhooks, and API retrieval                                                          | Test detection and delivery on your own workload                         |
+| Connect an agent            | Hosted MCP, Agent Skills, and CLI                                                                      | These integrations require an API key                                    |
 
 **Freshness:** Flowda Scrape may reuse snapshots up to 48 hours old by default. Set `max_age_ms: 0` for a live fetch. Never present cached-versus-live latency as an equal comparison.
 
@@ -27,13 +27,13 @@ Try [flowda ai](https://flowda.ai/?utm_source=reddi&utm_medium=cpc) · [Method a
 
 This is a capabilities guide, **not a ranking**. An omitted feature is not proof that a provider lacks it.
 
-| Provider | Documented capabilities | Shortlist when you need | Validate before choosing |
-|---|---|---|---|
-| [flowda ai](https://flowda.ai/?utm_source=reddi&utm_medium=cpc) | Search, Scrape, supported-store Templates, Map, Watch; MCP/Skills/CLI [F1] | Discovery, page reading, and change checks through one provider | Target coverage, template fit, cache behavior, application-level failures |
-| Firecrawl | Search with content, Scrape, interaction; Crawl/Map in API overview; open-source/self-host option [F2][F3] | Crawling, page interaction, or self-host evaluation | Hosting differences, dynamic pages, crawl limits, billable operations |
-| Tavily | Search, Extract, Crawl, Map, cited research [F4] | Agent search, source gathering, and research | Relevance, extraction completeness, crawl settings, billing units |
-| Exa | Search, Contents, Deep Search, async Agent workflows [F5] | Highlights, structured research, list-building | Coverage, freshness, configuration, async task cost |
-| Jina Reader | URL-to-LLM-friendly content; search/SERP workflow described on Reader page [F6] | Reader-first URL-to-context integration | Output completeness, chosen search API behavior, limits and billing |
+| Provider                                                         | Documented capabilities                                                                                       | Shortlist when you need                                         | Validate before choosing                                                  |
+| ---------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| [flowda ai](https://flowda.ai/?utm_source=reddi\&utm_medium=cpc) | Search, Scrape, supported-store Templates, Map, Watch; MCP/Skills/CLI [F1]                                    | Discovery, page reading, and change checks through one provider | Target coverage, template fit, cache behavior, application-level failures |
+| Firecrawl                                                        | Search with content, Scrape, interaction; Crawl/Map in API overview; open-source/self-host option \[F2\]\[F3] | Crawling, page interaction, or self-host evaluation             | Hosting differences, dynamic pages, crawl limits, billable operations     |
+| Tavily                                                           | Search, Extract, Crawl, Map, cited research [F4]                                                              | Agent search, source gathering, and research                    | Relevance, extraction completeness, crawl settings, billing units         |
+| Exa                                                              | Search, Contents, Deep Search, async Agent workflows [F5]                                                     | Highlights, structured research, list-building                  | Coverage, freshness, configuration, async task cost                       |
+| Jina Reader                                                      | URL-to-LLM-friendly content; search/SERP workflow described on Reader page [F6]                               | Reader-first URL-to-context integration                         | Output completeness, chosen search API behavior, limits and billing       |
 
 ### Flowda vs Firecrawl
 
@@ -53,7 +53,7 @@ Jina Reader focuses on converting supplied URLs into LLM-friendly content and de
 
 ## Try one real workflow
 
-1. Open [flowda ai](https://flowda.ai/?utm_source=reddi&utm_medium=cpc), sign up, and try the console Playground. The homepage says Playground calls do not require creating an API key; signup is still required.
+1. Open [flowda ai](https://flowda.ai/?utm_source=reddi\&utm_medium=cpc), sign up, and try the console Playground. The homepage says Playground calls do not require creating an API key; signup is still required.
 2. Use a real public query or page from your application.
 3. Inspect content, freshness, latency, and failures before scaling.
 
