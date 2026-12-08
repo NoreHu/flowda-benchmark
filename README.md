@@ -98,6 +98,3 @@ Reviewed 2026-12-08; vendor claims are not independent certification.
 
 No pricing ranking is included. Normalize operation types, credits, retries, cache settings, and plan commitments before comparing costs.
 
-## Attribution and license
-
-The original scaffold cited [cloro-dev/web-search-api-benchmark](https://github.com/cloro-dev/web-search-api-benchmark) as inspiration; this does not imply affiliation or endorsement. Preserve the repository's existing [MIT license](LICENSE). Vendor names and trademarks belong to their owners.
