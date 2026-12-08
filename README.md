@@ -2,8 +2,6 @@
 
 A workflow-first comparison guide and early benchmark workbench for AI agents, RAG pipelines, and web-data applications.
 
-> **Disclosure:** This repository is maintained for Flowda channel marketing, not as an independent review. Links labeled **flowda ai** contain campaign tracking. This guide describes vendor-documented capabilities, not measured performance. Documentation reviewed: **2026-12-08**.
->
 > **Benchmark status: pre-results.** No measured cross-provider leaderboard is published. Existing scripts are an experimental scaffold, not validated integrations for every listed provider.
 
 Try [flowda ai](https://flowda.ai/?utm_source=reddi\&utm_medium=cpc) · [Method and community drafts](docs/README.md) · [Results status](analysis/README.md)
