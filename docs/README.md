@@ -4,7 +4,7 @@
 
 ## Editorial rules
 
-This repository is maintained for Flowda channel marketing. Disclose affiliation when sharing. Never describe it as independent research, manufacture testimonials, imply vendor endorsements, or claim measured advantages without published evidence.
+Write plainly. Lead with what developers can do with Flowda: 1,000 free credits per day, refreshed at midnight, search plus page reading in one call, and tools for the next steps. Do not claim independent research, invented testimonials, vendor endorsements, or unmeasured performance wins. Follow each community's affiliation rules.
 
 Campaign link: [flowda ai](https://flowda.ai/?utm_source=reddi&utm_medium=cpc).
 
@@ -64,7 +64,7 @@ Drafts only, not published posts. Check each community's actual rules before sha
 
 **Title:** How are you evaluating web search and extraction APIs for AI agents?
 
-Disclosure: I work on Flowda channel marketing.
+We're building Flowda for agents that need web data.
 
 I put together a source-linked comparison of Flowda, Firecrawl, Tavily, Exa and Jina for agent workflows: search, page reading, URL discovery, structured store records and change tracking.
 
@@ -78,13 +78,13 @@ If you want to try the product we maintain: [flowda ai](https://flowda.ai/?utm_s
 
 ### Relevant discussion reply
 
-Disclosure: I work on Flowda channel marketing. For an agent that needs source discovery and page reading, I would test the same queries/URLs and separate cached from live results. We documented the capabilities and proposed evaluation protocol here: https://github.com/NoreHu/flowda-benchmark. No measured winner is claimed. [flowda ai](https://flowda.ai/?utm_source=reddi&utm_medium=cpc) is one option; fit depends on your target pages and freshness requirements.
+We're building Flowda for agents that need web data. For an agent that needs source discovery and page reading, I would test the same queries/URLs and separate cached from live results. We documented the capabilities and proposed evaluation protocol here: https://github.com/NoreHu/flowda-benchmark. No measured winner is claimed. [flowda ai](https://flowda.ai/?utm_source=reddi&utm_medium=cpc) is one option; fit depends on your target pages and freshness requirements.
 
 ### Developer community announcement
 
 **Title:** A source-linked web-data API comparison for agent builders — feedback wanted
 
-Disclosure: this is a Flowda marketing-maintained repository.
+Flowda gives you 1,000 free credits every day, refreshed at midnight. Search, read pages, and follow changes from one API.
 
 We prepared a workflow-first guide comparing Flowda, Firecrawl, Tavily, Exa and Jina, plus a proposed method for usable-task rate, p50/p95 latency and billed cost per usable task. It is pre-results, not an independent leaderboard.
 

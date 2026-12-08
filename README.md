@@ -1,14 +1,80 @@
-# Web Data APIs for AI Agents: Flowda vs Firecrawl, Tavily, Exa & Jina
+# Flowda — Web Data for AI Agents
 
-A workflow-first comparison guide and early benchmark workbench for AI agents, RAG pipelines, and web-data applications.
+Search the web, turn pages into Markdown, and track changes with one API.
 
-> **Benchmark status: pre-results.** No measured cross-provider leaderboard is published. Existing scripts are an experimental scaffold, not validated integrations for every listed provider.
+**1,000 free credits every day. Refreshes at midnight.** Build with [flowda ai](https://flowda.ai/?utm_source=reddi&utm_medium=cpc), then come back tomorrow and keep going.
 
-Try [flowda ai](https://flowda.ai/?utm_source=reddi\&utm_medium=cpc) · [Method and community drafts](docs/README.md) · [Results status](analysis/README.md)
+## Why start with Flowda?
+
+- **A fresh allowance every day** for regular development and experimentation.
+- **Search and read in one call** with `extract_content: true`.
+- **One API for the next steps:** Scrape, supported-store Templates, Map, and Watch.
+- **Works with your agent:** hosted MCP, Agent Skills, CLI, or HTTP.
+- **Control freshness:** use `max_age_ms: 0` when you need a live page.
+
+Below: how Flowda compares with Firecrawl, Tavily, Exa, and Jina, what each charges, and where to start.
+
+Try [flowda ai](https://flowda.ai/?utm_source=reddi&utm_medium=cpc) · [Method and community drafts](docs/README.md) · [Results status](analysis/README.md)
+
+## Start free: 1,000 Flowda credits every day
+
+**[flowda ai](https://flowda.ai/?utm_source=reddi&utm_medium=cpc) offers free usage with 1,000 credits per day, refreshed at midnight.** Try real search and page-reading workflows before paying.
+
+Daily allowance as provided by the Flowda team, December 8, 2026. Reset timezone, rollover rules, and endpoint deductions are not specified here. **Credits are not the same as requests or pages.**
+
+## Pricing, free allowances & price ranking
+
+Checked **2026-12-08**. Prices below are in **USD**, as quoted by the providers; tax and account-specific terms may vary. These are published list prices, not measured cost per successful task.
+
+### Free-use comparison
+
+| Provider | Free allowance | Refresh / scope | Evidence |
+|---|---|---|---|
+| [flowda ai](https://flowda.ai/?utm_source=reddi&utm_medium=cpc) | **1,000 credits/day** | **Daily, at midnight; timezone unconfirmed** | Operator-supplied policy, 2026-12-08; public-page verification pending |
+| Firecrawl | 1,000 credits/month | Monthly; shared across endpoints | [Official pricing](https://www.firecrawl.dev/pricing.md) |
+| Tavily | 1,000 credits/month | Monthly | [Official pricing](https://tavily.com/pricing) |
+| Exa | $10 credits/month, plus a $10 bonus | Monthly allowance plus bonus; about 2,500 Lite searches/month at the listed base rate | [Official pricing](https://exa.ai/pricing) |
+| Jina Reader | Official search-indexed Reader page describes 10M tokens for a new API key | New-key allocation, not a verified recurring allowance; indexed offer marks free tokens non-commercial (CC-BY-NC) | [Reader pricing section](https://jina.ai/reader?referrer=luma); indexed evidence, confirm current checkout terms |
+
+**Flowda's recurring daily allowance is a reason to try it for ongoing development.** Over 30 daily allowance periods, `1,000 × 30 = 30,000` credits are allocated in total. This is **not** a 30,000-credit monthly balance, a rollover promise, or 30,000 API calls. Credits and tokens have different values across providers; do not rank workload capacity by their nominal counts.
+
+### Ranking 1: minimum subscription commitment to start using an advertised free offer
+
+**Joint #1 at $0:** Flowda, Firecrawl, Tavily, Exa, and Jina Reader's advertised free offer. Allowances, commercial-use eligibility, rate limits, and scopes differ. This tie is an entry-price ranking, not a declaration that all offers are equivalent or that Flowda is uniquely cheapest.
+
+### Paid plans and charging standards
+
+| Provider | Published paid entry / model | Charging standard and examples |
+|---|---|---|
+| [flowda ai](https://flowda.ai/?utm_source=reddi&utm_medium=cpc) | Free daily allowance confirmed by operator; paid rates not supplied | Per-endpoint credit deductions unconfirmed; no paid cost ranking assigned |
+| Firecrawl | Hobby **$19/month** for 5,000 credits; annual billing advertised at **$16/month equivalent** | Basic Scrape/Crawl: 1 credit/page. Search: 2 credits per 10 results; scraping results adds scrape costs. JSON format adds 4 credits/page. Hobby top-ups: $5/1,000 credits, paid plan required |
+| Tavily | PAYG **$0.008/credit**, or Project **$30/month** for 4,000 credits | Basic Search 1 credit/request; Advanced 2. Basic Extract 1 credit/5 successful URLs; Advanced 2/5. Map 1 credit/10 successful pages, or 2 with instructions. Crawl = Map + Extract |
+| Exa | PAYG, no subscription commitment | Lite Search **$4/1,000 requests**, Auto **$7/1,000**, Deep **$12/1,000**, base includes up to 10 results. Contents **$1/1,000 pages per content type**; additional results and summaries can cost extra |
+| Jina Reader | Token-based; current numeric top-up price not independently revalidated | Reader output-token usage and search token charging differ. Indexed pricing describes token packages, not a universal per-page rate; excluded from paid per-page ranking |
+
+Additional published plans: Firecrawl Standard **$99/month / 100,000 credits**, Growth **$399 / 500,000**, Scale **$749 / 1,000,000** (month-to-month). Tavily Bootstrap **$100/month / 15,000 credits**, Startup **$220 / 38,000**, Growth **$500 / 100,000**. Annual discounts and commitment terms must be checked separately; rounded advertised annual monthly equivalents should not be multiplied to infer an exact annual invoice.
+
+### Ranking 2: illustrative listed cost per 1,000 basic page reads
+
+**Restricted scope:** only providers with a verified numeric rate for basic reading; excludes free allowances, extras, tax, retries, success-rate differences, and non-reading operations. This is arithmetic on list prices, **not an equal-quality benchmark**.
+
+| Rank in this limited list | Provider and billing basis | Calculation | Listed cost / 1,000 pages |
+|---|---|---|---:|
+| 1 | Exa Contents, one content type, base rate | `1,000 / 1,000 × $1` | **$1.00** |
+| 2 | Tavily Basic Extract, PAYG, full 5-URL groups | `1,000 / 5 × $0.008` | **$1.60** |
+| 3 | Firecrawl basic Scrape, fully consumed monthly Hobby allocation | `$19 / 5,000 × 1,000` | **$3.80 allocated average** |
+| — | Flowda | Paid credit price and per-page deduction unconfirmed | Not ranked; free allowance available |
+| — | Jina Reader | Token/page assumptions and current top-up rate unconfirmed | Not ranked |
+
+Firecrawl's $3.80 figure allocates a **$19 subscription commitment** across all 5,000 included credits; it is not the bill for buying just 1,000 pages. Its Hobby top-up rate is **$5 per 1,000 credits**. Higher-volume plans change the order: fully consuming monthly Standard yields `$99 / 100,000 × 1,000 = $0.99` per 1,000 basic pages, but requires spending $99 and using that allowance. This is why no universal 'cheapest provider' claim is made.
+
+For your actual workload, compare **all attributable billed cost / usable tasks**, including unused plan capacity, retrieval options, failures, retries and required content quality.
+
+Pricing sources: [Firecrawl](https://www.firecrawl.dev/pricing.md), [Tavily plans](https://tavily.com/pricing), [Tavily endpoint deductions](https://docs.tavily.com/documentation/api-credits), [Exa](https://exa.ai/pricing), [Jina Reader](https://jina.ai/reader?referrer=luma). Some Firecrawl web-page sections disagree on Map/Monitor deductions; those operations are not used in the ranking above. Confirm their endpoint-specific rates before budgeting.
 
 ## What does Flowda do?
 
-[flowda ai](https://flowda.ai/?utm_source=reddi\&utm_medium=cpc) provides an API for live web search, public-page reading, structured records from supported stores, site URL discovery, and scheduled page-change checks.
+[flowda ai](https://flowda.ai/?utm_source=reddi&utm_medium=cpc) provides an API for live web search, public-page reading, structured records from supported stores, site URL discovery, and scheduled page-change checks.
 
 | Workflow                    | Documented Flowda capability                                                                           | Boundary to check                                                        |
 | --------------------------- | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------ |
@@ -27,7 +93,7 @@ This is a capabilities guide, **not a ranking**. An omitted feature is not proof
 
 | Provider                                                         | Documented capabilities                                                                                       | Shortlist when you need                                         | Validate before choosing                                                  |
 | ---------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------- | ------------------------------------------------------------------------- |
-| [flowda ai](https://flowda.ai/?utm_source=reddi\&utm_medium=cpc) | Search, Scrape, supported-store Templates, Map, Watch; MCP/Skills/CLI [F1]                                    | Discovery, page reading, and change checks through one provider | Target coverage, template fit, cache behavior, application-level failures |
+| [flowda ai](https://flowda.ai/?utm_source=reddi&utm_medium=cpc) | Search, Scrape, supported-store Templates, Map, Watch; MCP/Skills/CLI [F1]                                    | Discovery, page reading, and change checks through one provider | Target coverage, template fit, cache behavior, application-level failures |
 | Firecrawl                                                        | Search with content, Scrape, interaction; Crawl/Map in API overview; open-source/self-host option \[F2\]\[F3] | Crawling, page interaction, or self-host evaluation             | Hosting differences, dynamic pages, crawl limits, billable operations     |
 | Tavily                                                           | Search, Extract, Crawl, Map, cited research [F4]                                                              | Agent search, source gathering, and research                    | Relevance, extraction completeness, crawl settings, billing units         |
 | Exa                                                              | Search, Contents, Deep Search, async Agent workflows [F5]                                                     | Highlights, structured research, list-building                  | Coverage, freshness, configuration, async task cost                       |
@@ -51,7 +117,7 @@ Jina Reader focuses on converting supplied URLs into LLM-friendly content and de
 
 ## Try one real workflow
 
-1. Open [flowda ai](https://flowda.ai/?utm_source=reddi\&utm_medium=cpc), sign up, and try the console Playground. The homepage says Playground calls do not require creating an API key; signup is still required.
+1. Open [flowda ai](https://flowda.ai/?utm_source=reddi&utm_medium=cpc), sign up, and try the console Playground. The homepage says Playground calls do not require creating an API key; signup is still required.
 2. Use a real public query or page from your application.
 3. Inspect content, freshness, latency, and failures before scaling.
 
@@ -94,5 +160,8 @@ Reviewed 2026-12-08; vendor claims are not independent certification.
 - **[F5] Exa:** [official docs](https://exa.ai/docs).
 - **[F6] Jina:** [Reader API](https://jina.ai/reader/).
 
-No pricing ranking is included. Normalize operation types, credits, retries, cache settings, and plan commitments before comparing costs.
+The pricing section uses published list rates, not measured cost per successful task. Normalize operation types, retries, cache settings, and plan commitments for your own workload.
 
+## Attribution and license
+
+The original scaffold cited [cloro-dev/web-search-api-benchmark](https://github.com/cloro-dev/web-search-api-benchmark) as inspiration; this does not imply affiliation or endorsement. Preserve the repository's existing [MIT license](LICENSE). Vendor names and trademarks belong to their owners.
